@@ -1,6 +1,6 @@
 Welcome to the sample-globeapi-sms-android wiki!
 
-## How to obtain your `ACCESS_TOKEN` Follow these Steps!
+## How to obtain your `ACCESS_TOKEN` AND `SHORT_CODE` Follow these Steps!
 
 ### Step 1:
 
