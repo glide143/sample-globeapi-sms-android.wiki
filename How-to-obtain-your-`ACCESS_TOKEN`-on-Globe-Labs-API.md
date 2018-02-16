@@ -29,7 +29,7 @@ After finish all and submit you will be redirect here
 
 ![](https://github.com/glide143/sample-globeapi-sms-android/blob/master/Screen%20Shot/3.png)
 
-**In here you will see your basic app credential.**
+**In here you will see your basic app credential. And Also Here you can see your `SHORT_CODE`**
 
 ### Step 4:
 
