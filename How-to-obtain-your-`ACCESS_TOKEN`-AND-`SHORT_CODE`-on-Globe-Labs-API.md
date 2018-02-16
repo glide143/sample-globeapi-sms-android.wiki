@@ -35,7 +35,7 @@ After finish all and submit you will be redirect here
 
 Now, To get the `ACCESS_TOKEN` you can choose either of the following
 
-![](https://github.com/glide143/sample-globeapi-sms-android/blob/master/Screen%20Shot/4.png)
+![](https://github.com/glide143/sample-globeapi-sms-android/blob/master/Screen%20Shot/4_1.png)
 
 **For me i personally choose option 2**
 
