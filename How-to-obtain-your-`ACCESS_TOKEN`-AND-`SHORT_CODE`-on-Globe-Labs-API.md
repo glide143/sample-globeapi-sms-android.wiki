@@ -22,6 +22,9 @@ You will be redirected to a form that need to filled up
 
 ![](https://github.com/glide143/sample-globeapi-sms-android/blob/master/Screen%20Shot/2.png)
 
+**You can use my endpoint/redirectUrl that i made:** https://request-api-key-service.herokuapp.com/code [**HTTP Request**](https://www.tutorialspoint.com/http/http_requests.htm) **used here is a** [**POST**](https://en.wikipedia.org/wiki/POST_(HTTP)) *request*
+
+
 
 ### Step 4:
 
@@ -53,7 +56,7 @@ You will receive a text with a code which will input here
 
 ### Step 7:
 
-Don't worry, if you got redirect and go to a page like this
+you got redirect and go to a page like this
 
 ![](https://github.com/glide143/sample-globeapi-sms-android/blob/master/Screen%20Shot/7.PNG)
 
